@@ -43,5 +43,4 @@ Modifier
 │── css/                 # Dossier pour les styles CSS
 │── js/                  # Dossier pour le JavaScript (si nécessaire pour la dynamique)
 │── README.md            # Explication du projet et instructions
-Explication de certaines pages :
-Page "À propos" : Cette page sert normalement à présenter le créateur du site et son projet, mais tu as mentionné ne pas en avoir besoin. Si tu choisis de ne pas l'inclure, tu peux rediriger l’attention vers d'autres sections plus interactives du site.
+
